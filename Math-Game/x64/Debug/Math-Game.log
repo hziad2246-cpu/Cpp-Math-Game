@@ -1,0 +1,5 @@
+﻿  Math-Game.cpp
+C:\Users\User\source\repos\Math-Game\Math-Game\Math-Game.cpp(64,18): warning C4101: 'QuestionLevel': unreferenced local variable
+C:\Users\User\source\repos\Math-Game\Math-Game\Math-Game.cpp(79,17): warning C4101: 'OperationType': unreferenced local variable
+C:\Users\User\source\repos\Math-Game\Math-Game\Math-Game.cpp(180,1): warning C4715: 'GetOperationTypeSimbol': not all control paths return a value
+  Math-Game.vcxproj -> C:\Users\User\source\repos\Math-Game\x64\Debug\Math-Game.exe
